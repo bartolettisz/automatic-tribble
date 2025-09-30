@@ -1,0 +1,173 @@
+{
+  "paths": [
+    {
+      "_path": "Lib/site-packages/dotenv/__init__.py",
+      "path_type": "hardlink",
+      "sha256": "6dd00669a04039cfc7caaab2f143958de7490e050da8c4cb966a9c3ab302742f",
+      "size_in_bytes": 1298
+    },
+    {
+      "_path": "Lib/site-packages/dotenv/__main__.py",
+      "path_type": "hardlink",
+      "sha256": "3744612c6ee71c8aad9491f0c1ea48a3ecdb24f371f6c7b0082446639dbc87fe",
+      "size_in_bytes": 129
+    },
+    {
+      "_path": "Lib/site-packages/dotenv/__pycache__/__init__.cpython-312.pyc",
+      "path_type": "hardlink",
+      "sha256": "cd3bd875986fd74dfe5e744bacb27372f48e0b33c646c5674964dfa69a183b62",
+      "size_in_bytes": 1639
+    },
+    {
+      "_path": "Lib/site-packages/dotenv/__pycache__/__main__.cpython-312.pyc",
+      "path_type": "hardlink",
+      "sha256": "90220d03428d4b52c66b221eae79427cdefe095d1bc197ba9c438ea2f15ca4ac",
+      "size_in_bytes": 306
+    },
+    {
+      "_path": "Lib/site-packages/dotenv/__pycache__/cli.cpython-312.pyc",
+      "path_type": "hardlink",
+      "sha256": "b660711c2dfb67bf39913464a184b8e4c63b153d40088075e5f9e5c8c8a6f2fa",
+      "size_in_bytes": 8658
+    },
+    {
+      "_path": "Lib/site-packages/dotenv/__pycache__/ipython.cpython-312.pyc",
+      "path_type": "hardlink",
+      "sha256": "4a769d37a562aafbb31457a2ec178d258111aed55c310c776a80318b67e5f0da",
+      "size_in_bytes": 1915
+    },
+    {
+      "_path": "Lib/site-packages/dotenv/__pycache__/main.cpython-312.pyc",
+      "path_type": "hardlink",
+      "sha256": "35de0d63b6b7749dbc80c21ec1b0b1f1a28bcc1f92a216ced888fc2750a3c1c3",
+      "size_in_bytes": 16550
+    },
+    {
+      "_path": "Lib/site-packages/dotenv/__pycache__/parser.cpython-312.pyc",
+      "path_type": "hardlink",
+      "sha256": "55f37727d83d07658e2652d89d85ba6e8658cfddeb53d3c0d407dc249d2e8bef",
+      "size_in_bytes": 9680
+    },
+    {
+      "_path": "Lib/site-packages/dotenv/__pycache__/variables.cpython-312.pyc",
+      "path_type": "hardlink",
+      "sha256": "a1f1ddaa9e07c0771c1e25eb09cc8c8904f6c201188d2d20b7b35ce6b02201f3",
+      "size_in_bytes": 5062
+    },
+    {
+      "_path": "Lib/site-packages/dotenv/__pycache__/version.cpython-312.pyc",
+      "path_type": "hardlink",
+      "sha256": "93a391428666b2910d926cad114ad548bdd084a38b49f4584bb61a2bcba2eaa4",
+      "size_in_bytes": 159
+    },
+    {
+      "_path": "Lib/site-packages/dotenv/cli.py",
+      "path_type": "hardlink",
+      "sha256": "007acc80ca3f4eb0d8cb2620eece14fa6d871a933b84398e02d77ff647446528",
+      "size_in_bytes": 5383
+    },
+    {
+      "_path": "Lib/site-packages/dotenv/ipython.py",
+      "path_type": "hardlink",
+      "sha256": "6af23a69ecff4719c1a6d62072122ab85d934a0288f863a1637a698aedd5b961",
+      "size_in_bytes": 1303
+    },
+    {
+      "_path": "Lib/site-packages/dotenv/main.py",
+      "path_type": "hardlink",
+      "sha256": "438364ba12ff8bb0b0935940bae149e3e12ad0cc7ac04dab96d63ac094f6c2ea",
+      "size_in_bytes": 11926
+    },
+    {
+      "_path": "Lib/site-packages/dotenv/parser.py",
+      "path_type": "hardlink",
+      "sha256": "1cc074555cbf7de8ccb8667f15d8a0ce59ff74113d9ec000699ee8970a00652c",
+      "size_in_bytes": 5298
+    },
+    {
+      "_path": "Lib/site-packages/dotenv/py.typed",
+      "path_type": "hardlink",
+      "sha256": "f0f8f2675695a10a5156fb7bd66bafbaae6a13e8d315990af862c792175e6e67",
+      "size_in_bytes": 26
+    },
+    {
+      "_path": "Lib/site-packages/dotenv/variables.py",
+      "path_type": "hardlink",
+      "sha256": "1edbd830e3b2ca8806199bfe6241b378c38ab68befaaa1b387f90807dc6e02da",
+      "size_in_bytes": 2404
+    },
+    {
+      "_path": "Lib/site-packages/dotenv/version.py",
+      "path_type": "hardlink",
+      "sha256": "fab78d897af6e67514ede9bbfc8289ce2982235d16e2703ca2ec4088eaf815a4",
+      "size_in_bytes": 23
+    },
+    {
+      "_path": "Lib/site-packages/python_dotenv-0.21.0.dist-info/INSTALLER",
+      "path_type": "hardlink",
+      "sha256": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8",
+      "size_in_bytes": 5
+    },
+    {
+      "_path": "Lib/site-packages/python_dotenv-0.21.0.dist-info/LICENSE",
+      "path_type": "hardlink",
+      "sha256": "d27209ab3d162782a8f8e3872b9b353c49e092c9aa467a64522883407d8d1030",
+      "size_in_bytes": 4600
+    },
+    {
+      "_path": "Lib/site-packages/python_dotenv-0.21.0.dist-info/METADATA",
+      "path_type": "hardlink",
+      "sha256": "241f720af8a6f3569e97d285cc7fd25c97e0bf1c74cab7420c2d3be638892153",
+      "size_in_bytes": 21313
+    },
+    {
+      "_path": "Lib/site-packages/python_dotenv-0.21.0.dist-info/RECORD",
+      "path_type": "hardlink",
+      "sha256": "5229c5f930e4ca0229d1967c0f4c5114330c63adb8361d4c10c94cf574931cdd",
+      "size_in_bytes": 1935
+    },
+    {
+      "_path": "Lib/site-packages/python_dotenv-0.21.0.dist-info/REQUESTED",
+      "path_type": "hardlink",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_in_bytes": 0
+    },
+    {
+      "_path": "Lib/site-packages/python_dotenv-0.21.0.dist-info/WHEEL",
+      "path_type": "hardlink",
+      "sha256": "c903798389a0e00c9b4639208bef72cb889010589b1909a5cfbf0f8a4e4eafe0",
+      "size_in_bytes": 92
+    },
+    {
+      "_path": "Lib/site-packages/python_dotenv-0.21.0.dist-info/direct_url.json",
+      "path_type": "hardlink",
+      "sha256": "05cd7718cd81fe2ce0f3f3078d473c3d2cd642f56dcb8352bf43442bfa9d50be",
+      "size_in_bytes": 121
+    },
+    {
+      "_path": "Lib/site-packages/python_dotenv-0.21.0.dist-info/entry_points.txt",
+      "path_type": "hardlink",
+      "sha256": "c91975ac26ecc1bd6741343f8194650b0e507da6f3b541a77c658b8655c535d2",
+      "size_in_bytes": 47
+    },
+    {
+      "_path": "Lib/site-packages/python_dotenv-0.21.0.dist-info/top_level.txt",
+      "path_type": "hardlink",
+      "sha256": "7b2a941f848724dafa6a139897122e9d3af85e29c4f19e5a8d62ddacadebd03f",
+      "size_in_bytes": 7
+    },
+    {
+      "_path": "Scripts/dotenv-script.py",
+      "path_type": "hardlink",
+      "sha256": "1fba16fef6f98c76a351dd420d224135670d05acbf8b94d1cbf535928b4ef860",
+      "size_in_bytes": 202
+    },
+    {
+      "_path": "Scripts/dotenv.exe",
+      "path_type": "hardlink",
+      "sha256": "5ea569f2b5bc9c273351641a1a3c52821ce2a9370bc8202f0247c793ebd8a618",
+      "size_in_bytes": 41984
+    }
+  ],
+  "paths_version": 1
+}
